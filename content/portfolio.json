@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:51:03.699Z",
+  "updatedAt": "2026-11-28T22:46:15.785Z",
   "profileVersion": "2026-10-30T21:18:58Z",
   "profile": {
     "name": "Naga Shreeshyl",
@@ -327,6 +327,33 @@
       "ai": true,
       "private": false,
       "live": null
+    },
+    {
+      "slug": "mac-tidy",
+      "url": "https://github.com/Nagashreeshyl/mac-tidy",
+      "homepage": null,
+      "private": false,
+      "stars": 0,
+      "createdAt": "2026-11-28T20:35:57Z",
+      "pushedAt": "2026-11-28T20:36:04Z",
+      "live": null,
+      "languages": [
+        {
+          "name": "Shell",
+          "pct": 100
+        }
+      ],
+      "title": "mac-tidy",
+      "tagline": "One zsh script to find what's eating your Mac's disk and RAM, and safely clean what rebuilds itself",
+      "summary": "One zsh script to find what's eating your Mac's disk and RAM, and safely clean what rebuilds itself",
+      "problem": "",
+      "howItWorks": [],
+      "highlights": [],
+      "stack": [
+        "Shell"
+      ],
+      "category": "Tools",
+      "ai": false
     },
     {
       "slug": "lumo",
@@ -1582,17 +1609,18 @@
           ]
         },
         {
-          "name": "Kotlin",
-          "projects": [
-            "lumo"
-          ]
-        },
-        {
           "name": "Shell",
           "projects": [
+            "mac-tidy",
             "nick-clean",
             "voca",
             "langp"
+          ]
+        },
+        {
+          "name": "Kotlin",
+          "projects": [
+            "lumo"
           ]
         },
         {
