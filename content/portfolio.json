@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:33:41.465Z",
+  "updatedAt": "2026-12-09T16:32:17.624Z",
   "profileVersion": "2026-10-30T21:18:58Z",
   "profile": {
     "name": "Naga Shreeshyl",
@@ -327,6 +327,33 @@
       "ai": true,
       "private": false,
       "live": null
+    },
+    {
+      "slug": "gen-z-browser",
+      "url": "https://github.com/Nagashreeshyl/gen-z-browser",
+      "homepage": null,
+      "private": false,
+      "stars": 0,
+      "createdAt": "2026-12-09T14:44:00Z",
+      "pushedAt": "2026-12-09T16:21:59Z",
+      "live": null,
+      "languages": [
+        {
+          "name": "Rust",
+          "pct": 100
+        }
+      ],
+      "title": "gen-z-browser",
+      "tagline": "A keyboard-first browser for macOS that shows nothing but the page. Rust + WebKit, low memory.",
+      "summary": "A keyboard-first browser for macOS that shows nothing but the page. Rust + WebKit, low memory.",
+      "problem": "",
+      "howItWorks": [],
+      "highlights": [],
+      "stack": [
+        "Rust"
+      ],
+      "category": "Tools",
+      "ai": false
     },
     {
       "slug": "mac-tidy",
@@ -1609,6 +1636,14 @@
           ]
         },
         {
+          "name": "Rust",
+          "projects": [
+            "gen-z-browser",
+            "vacai",
+            "langp"
+          ]
+        },
+        {
           "name": "Shell",
           "projects": [
             "mac-tidy",
@@ -1897,13 +1932,6 @@
           "name": "IndexedDB",
           "projects": [
             "ghostchat"
-          ]
-        },
-        {
-          "name": "Rust",
-          "projects": [
-            "vacai",
-            "langp"
           ]
         },
         {
